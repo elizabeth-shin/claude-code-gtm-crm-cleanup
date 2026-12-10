@@ -1,0 +1,24 @@
+source_row,original_account_name,column,old_value,new_value,change_type,note
+1,acme corp ,account_name,acme corp ,Acme Corp,format,standardized
+1,acme corp ,contact_email,JANE.DOE@ACME.COM,jane.doe@acme.com,format,standardized
+1,acme corp ,phone,415.555.0101,(415) 555-0101,format,standardized
+1,acme corp ,state,California,CA,format,standardized
+1,acme corp ,(entire row),acme corp  | acme.com | JANE.DOE@ACME.COM | 415.555.0101 | California | Sam | 2026-11-02,,row_removed,merged into row 2 (more recent last_activity)
+1,acme corp ,account_name,Acme Corp,Acme Corporation,merge_value,kept value from row 2
+1,acme corp ,owner,Sam,Priya,merge_value,kept value from row 2
+1,acme corp ,last_activity,2026-11-02,2026-11-20,merge_value,kept value from row 2
+2,Acme Corporation,website,www.acme.com,acme.com,format,standardized
+3,Globex  ,account_name,Globex  ,Globex,format,standardized
+3,Globex  ,phone,212-555-0199,(212) 555-0199,format,standardized
+3,Globex  ,state,new york,NY,format,standardized
+4,Initech LLC,phone,5125550134,(512) 555-0134,format,standardized
+4,Initech LLC,(entire row),Initech LLC | initech.com | b.lumbergh@initech.com | 5125550134 | TX | Priya | 2026-09-30,,row_removed,merged into row 5 (more recent last_activity)
+4,Initech LLC,account_name,Initech LLC,Initech,merge_value,kept value from row 5
+4,Initech LLC,contact_email,b.lumbergh@initech.com,bill@initech.com,merge_value,kept value from row 5
+4,Initech LLC,owner,Priya,Sam,merge_value,kept value from row 5
+4,Initech LLC,last_activity,2026-09-30,2026-11-28,merge_value,kept value from row 5
+5,initech,account_name,initech,Initech,format,standardized
+5,initech,website,https://initech.com/,initech.com,format,standardized
+5,initech,phone,512 555 0134,(512) 555-0134,format,standardized
+5,initech,state,Texas,TX,format,standardized
+6,Umbrella Co,phone,800-555-0177,(800) 555-0177,format,standardized
