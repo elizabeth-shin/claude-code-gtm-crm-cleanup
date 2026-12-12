@@ -31,9 +31,9 @@ python3 clean_accounts.py sample/accounts_export.csv --out-dir results
 ```
 
 ```
-6 rows in, 4 rows out
-wrote results/accounts_clean.csv
-wrote results/changes_log.csv
+Read 6 rows from sample/accounts_export.csv
+Wrote 4 accounts to results/accounts_clean.csv
+Logged 17 entries to results/changes_log.csv: 14 standardized, 2 merged, 0 filled, 1 flagged
 ```
 
 To run it on your own export, swap in your file name. The script never modifies your export, and it won't overwrite earlier results unless you add `--force`. It prints a warning for anything it isn't sure about, such as a non-US phone number, an unknown state, or a company name typed in all capitals.
