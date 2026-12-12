@@ -1,0 +1,7 @@
+account_name,website,contact_email,phone,state,owner,last_activity
+acme corp ,acme.com,JANE.DOE@ACME.COM,415.555.0101,California,Sam,2026-11-02
+Acme Corporation,www.acme.com,jane.doe@acme.com,(415) 555-0101,CA,Priya,2026-11-20
+Globex  ,globex.io,info@globex.io,212-555-0199,new york,Sam,2026-10-15
+Initech LLC,initech.com,b.lumbergh@initech.com,5125550134,TX,Priya,2026-09-30
+initech,https://initech.com/,bill@initech.com,512 555 0134,Texas,Sam,2026-11-28
+Umbrella Co,umbrella.co,,800-555-0177,WA,Priya,2026-08-01
